@@ -1,0 +1,20 @@
+### This guide will assume two things:
+-You have played starbound before  
+-You have the "Frackin Universe" mod installed and understand how it's research tree works.  
+-Understand some spoilers might be included in this guide
+***
+
+## Getting to your first-next system from a new character
+#### Assuming the intro is either skipped or completed:
+-Interact with your ship's console  
+ -Select ``frackin ship`` and choose which ``BYOS`` ship you want to start with.   
+
+-Beam down to the starting planet  
+ -You will want to look out for science slug, should be directly **east (primarily)** or west of the landing zone.  
+ -Start his tutorial quest  
+  -You will have a quest from S.A.I.L about ``finding the source of power to potentially fix your ship``, in order to reach the cave that continues this mission, you will ``need`` to finish slug guy's quest which will involve the following steps.  
+   1.TBA  
+
+-You can then enter the cave system to continue the S.A.I.L quest (entrance is located somewhere on the surface of the starting world)  
+-``When the cave quest is over, you will be taken to the outpost.`` At this point, continue Esther's quest normally ``up to`` the Erichus Mining mission.  
+   -Before starting the Erichus mission, understand Frackin added a lot of enemy variance and difficulty. you WILL need better gear. The **iron shotgun** from the **Armorworks table** is a great weapon to help if you can kite.
