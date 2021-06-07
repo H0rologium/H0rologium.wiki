@@ -60,3 +60,26 @@ In total, to go from a machining table and Armorworks to an EPP you would need:
 For Machining Table -> Hand Mill -> Oxygen (from hand Mill) -> Tier 1 EPP (from Armorworks)
 
 ***
+
+### What is up with mechs??
+#### Frackin's Revamped mech system is interesting  
+
+Once you defeat dreadwing as normal you will receive your mech. But you *should* notice the overhaul mechs have undergone. Most Notably:
+* Mechs now have a fuel system, being able to be powered by many more fuels than just erichus
+  * You can use [this page](https://frackinuniverse.miraheze.org/wiki/Acceptable_Mech_Fuel) as a reference.
+* A new mech management menu can be opened from the **Personal Tricoder** 
+  * **This is how you manage most mech systems, remember to check this menu frequently**
+* Mechs now have health which is separate from the energy bar. They must be repaired on their own and do not automatically get health back on a recall.  
+* Mechs now have a weight system, choosing between heaviness and fuel efficiency. 
+  * A mech's mass is determined by each part of the mech installed. 
+    * Mass greater than 8 - Mechs affect tiles when walked on, causing impact damage (slight). The higher your mass, the more effect your mass will have on tiles. Your velocity at impact is the key factor in deciding the total effect. Your mass also directly affects the radius of your impact.
+Actual damage maxes out at 300 (divided by 2... 150 for each foot) and can be applied simply by walking over creatures as well as jumping on them. Maximum explosive force is 55.
+    * Mass greater than 15 - Mech mass at 15 or higher begins to reduce booster and leg speed and control slightly. Mechs over 15 tonnes will take increased damage from long falls. 
+    * Mass greater than 20 - Mech mass of 20 or higher affects speed and booster control more seriously
+* Movement revamp: mechs stand taller, and have a different movement scheme.
+  * You can press crouch (S by default) to have the mech squat and fit through 5 block tall gaps.
+  * You can press W to have the mech enter flight mode wherever you may be.  
+* Mechs now also have their own independent augment system.
+
+***
+
