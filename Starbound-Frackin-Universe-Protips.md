@@ -17,4 +17,9 @@
 
 -You can then enter the cave system to continue the S.A.I.L quest (entrance is located somewhere on the surface of the starting world)  
 -``When the cave quest is over, you will be taken to the outpost.`` At this point, continue Esther's quest normally ``up to`` the Erichus Mining mission.  
-   -Before starting the Erichus mission, understand Frackin added a lot of enemy variance and difficulty. you WILL need better gear. The **iron shotgun** from the **Armorworks table** is a great weapon to help if you can kite.
+   -Before starting the Erichus mission, understand Frackin added a lot of enemy variance and difficulty. you WILL need better gear. The **iron shotgun** from the **Armorworks table** is a great weapon to help if you can kite (if you have the research).  
+
+-After the mission is completed, Pete will *fix* your ship's drive but Frackin needs extra steps!!
+-You need to craft a new **STL Drive**, the old one can be sold. You can research STL drives under Engineering.  
+ -This drive will allow inter-planet travel. To go interstellar you need a FTL, researched in Engineering and uses your existing STL as an ingredient (mine the STL to craft it).  
+
