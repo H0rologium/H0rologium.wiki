@@ -106,52 +106,46 @@ Research-wise, you will want to be solely inside of the **Electronics** research
 # What hit me? Frackin's Amazing Combat System
 #### understanding why swords are dope
 
-**Frackin Universe very heavily changes up the combat system in the game, things like old stun-locks most likely will not work and players have to actually try to survive
+** Frackin Universe very heavily changes up the combat system in the game, things like old stun-locks most likely will not work and players have to actually try to survive**  
 
-Resistances
-A core part of gameplay, every player in FU must adapt to survive the various elements thrown at them. The same applies in reverse to any foes the player engages in combat. Knowing what element to use at the right time can make or break a journey, leading to painful or deadly consequences to the unprepared. The various elements are as follows:
+-Resistances  
+ * Knowing what element to use at the right time can make or break a journey, leading to painful or deadly consequences to the unprepared. The various elements are as follows:
 
-Element (Damage) Type
-Fire
-Ice
-Electric
-Poison
-Physical
-Cosmic - Most common from strange, ethereal monsters.
-Shadow - Most common from Elder enemies, but also (obviously) darkness-themed monsters.
-Radioactive - Prevalent from Precursor enemies as well as radiation-themed ones.
-Silver - Universal Damage Type. Unresisted.
-Hoarfrost - A variant of the Ice type
-Hellfire - A variant of the Fire type
-Bioweapon - A variant of the Poison type
-Aether - A variant of the Cosmic type
-Meow - Special type. Unresisted.
+##### Element (Damage) Type:  
+* Fire
+* Ice
+* Electric
+* Poison
+* Physical
+* Cosmic - Most common from strange, ethereal monsters.
+* Shadow - Most common from Elder enemies, but also (obviously) darkness-themed monsters.
+* Radioactive - Prevalent from Precursor enemies as well as radiation-themed ones.
+* Silver - Universal Damage Type. Unresisted.
+* Hoarfrost - A variant of the Ice type
+* Hellfire - A variant of the Fire type
+* Bioweapon - A variant of the Poison type
+* Aether - A variant of the Cosmic type
+* Meow - Special type. Unresisted.
 
-Some monsters are completely immune to certain types of damage, which will render them invulnerable to it. This will require a player to swap to a different sort of damage to take the enemy down. To survive most effectively you'll need to keep more than one elemental weapon on your person.
+*Some monsters are completely immune to certain types of damage, which will render them invulnerable to it. **This will require a player to swap to a different sort of damage to take the enemy down.** To survive most effectively you'll need to keep more than one elemental weapon on your person.*
 
 
-Armor Types
-Note: Vanilla armors are not placed within the groups below, and do not have any set bonuses. They should be avoided for general wear, as they will greatly harm your ability to survive the mods challenges. Still totally great as cosmetic choices though!
-Defense Type
-Balanced - Focused around generally balanced abilities. These rarely suffer in any area, but also provide few bonuses.
-Tank - Focused heavily around defense, but without sacrificing too much power. Have useful benefits in set bonuses.
-Power Tank - Focused entirely on defense, and sacrifices some attack in order to boost this. Plenty of defensive/protective set bonuses.
-Attack - Oriented around damage, but without risking too much defense loss. Few substantial bonuses apart from combat-focused ones.
-Power Attack - Entirely devoted to causing damage. Sacrifices most defense in favor of this trait. Very few defensive set bonuses.
-Exploration - While their stats can vary, they always provide some measure of environmental protection (usually several).
+#### Armor Types
+Note: Vanilla armors are not placed within the groups below, and do not have any set bonuses. They should be avoided for general wear, as they will greatly harm your ability to survive the mods challenges. Still totally great as cosmetic choices though!  
+Defense Type  
+Balanced - Focused around generally balanced abilities. These rarely suffer in any area, but also provide few bonuses.  
+Tank - Focused heavily around defense, but without sacrificing too much power. Have useful benefits in set bonuses.  
+Power Tank - Focused entirely on defense, and sacrifices some attack in order to boost this. Plenty of defensive/protective set bonuses.  
+Attack - Oriented around damage, but without risking too much defense loss. Few substantial bonuses apart from combat-focused ones.  
+Power Attack - Entirely devoted to causing damage. Sacrifices most defense in favor of this trait. Very few defensive set bonuses.  
+Exploration - While their stats can vary, they always provide some measure of environmental protection (usually several).  
 
 
 Armor Set Bonuses
 What you wear matters a lot. As you explore worlds and develop a playstyle, you'll want to create armor that helps you to survive. One suit of armor will not do it for exploration in FU. You're going to need different outfits for different worlds just to survive the elements. Radiation is a very different problem from Insanity, and so on.
 
-
-
-Species-Specific Bonuses
+#### Species-Specific Bonuses
 Don't forget that your Racial Abilities play a part in what you are best at, in terms of combat. While no race is penalized in their weapon choices, all of them have potential bonuses from specific types of gear. Pay attention to those bonuses, as they will greatly influence how you play.
-
-Note that you can turn off these Racial Abilities.
-
-
 
 Critical Attacks and Critical Damage
 Weapon item tooltips have new icons. The two on the left represent Critical Chance bonus and Critical Damage bonus.
