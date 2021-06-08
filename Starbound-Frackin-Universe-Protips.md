@@ -4,7 +4,7 @@
 * Understand some spoilers might be included in this guide
 ***
 
-## Getting to your first-next system from a new character
+# Getting to your first-next system from a new character
 #### Assuming the intro is either skipped or completed:
 * Interact with your ship's console  
   * Select ``frackin ship`` and choose which ``BYOS`` ship you want to start with.   
@@ -38,7 +38,7 @@ Including the creation of the machining table, in total to directly reach FTL co
 To make machining table -> STL -> Warp Manifold -> FTL
 ***
 
-## Baby's first EPP! 
+# Baby's first EPP! 
 #### Making the oxygen pack or going straight to the first tier EPP
 
 -The EPP system is slightly ~~very~~ different to get into.  
@@ -63,7 +63,7 @@ For Machining Table -> Hand Mill -> Oxygen (from hand Mill) -> Tier 1 EPP (from 
 
 ***
 
-### What is up with mechs??
+# What is up with mechs??
 #### Frackin's Revamped mech system is interesting  
 
 Once you finish the tutorial quest as normal you will get your mech. But you *should* notice the overhaul mechs have undergone. Most Notably:
@@ -87,3 +87,16 @@ Actual damage maxes out at 300 (divided by 2... 150 for each foot) and can be ap
 
 ***
 
+# The fastest way to electrocute yourself   
+#### (Read: getting to the wiring station)  
+
+-A fun little side tree is getting to the wiring station, here is how:  
+Research-wise, you will want to be solely inside of the **Electronics** research tree. You will grow the tree left as you research **Item Utilities** then research **Technical Wiring**. 
+* Your total research requirements will be:  
+  1. 2320x Research
+  2. 1x Potato
+  3. 5x Electromagnet (made at machining table for **1 iron bar** and **2 copper wire** ea.)
+  4. 5x Laser diode (made at machining table for **1 iron bar**, **1 carbon dioxide** and **1 glass** for 5x)
+  5. 5x Titanium Bar
+  6. 29x Copper Wire
+-Once researched the wiring station can be crafted at the engineer's table (tier 2 inventor's table) for a whopping **10x Titanium Bar**, **5x Silicon Board**, **2x Stick of RAM**, **10x Copper Wire** and **1x Battery**.
