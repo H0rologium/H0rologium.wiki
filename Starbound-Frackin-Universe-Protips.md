@@ -13,7 +13,9 @@
   * You will want to look out for science slug, should be directly **east (primarily)** or west of the landing zone.  
   * Start his tutorial quest  
   * You will have a quest from S.A.I.L about ``finding the source of power to potentially fix your ship``, in order to reach the cave that continues this mission, you will ``need`` to finish slug guy's quest which will involve the following steps.  
-    1. TBA  
+    1. Research and craft a furnace
+    2. Research and craft a machining table
+    3. Research and craft a foraging table.
 
 -You can then enter the cave system to continue the S.A.I.L quest (entrance is located somewhere on the surface of the starting world)  
 * ``When the cave quest is over, you will be taken to the outpost.`` At this point, continue Esther's quest normally ``up to`` the Erichus Mining mission.  
@@ -45,8 +47,8 @@ To make machining table -> STL -> Warp Manifold -> FTL
 TBA  
 
 ### The real T1 EPP  
--The T1 EPP will require **6x Tungsten Bar**, **4x Oxygen** and **5x Glass**  
- * Oxygen is a chemically extracted resource whose cheapest method of creation is through the ``Hand Mill``, which can be crafted at the machining table for **1x Iron Bar**, **2x Timber** and **1x Copper Bar**  
+-The T1 EPP will require **6x Tungsten Bar**, **4x Oxygen** and **5x Glass**, as well as the **Tungsten Equipment** research from the armor and weapons tree.    
+ * Oxygen is a chemically extracted resource whose cheapest method of creation is through the ``Hand Mill``, which can be crafted at the machining table for **1x Iron Bar**, **2x Timber** and **1x Copper Bar** and researched through **Extraction Basics** from the Engineering Tree.  
    * When you have the mill, you can make a tank of oxygen for every **10x water** input. The machine will consume the input then process, so if you remove the remaining stack the current resources will still process into the oxygen. Note this method creates hydrogen as a side-product  
 
 In total, to go from a machining table and Armorworks to an EPP you would need:
@@ -64,9 +66,11 @@ For Machining Table -> Hand Mill -> Oxygen (from hand Mill) -> Tier 1 EPP (from 
 ### What is up with mechs??
 #### Frackin's Revamped mech system is interesting  
 
-Once you defeat dreadwing as normal you will receive your mech. But you *should* notice the overhaul mechs have undergone. Most Notably:
+Once you finish the tutorial quest as normal you will get your mech. But you *should* notice the overhaul mechs have undergone. Most Notably:
+* When you first 'unlock' the mech, especially if you have a mod letting you skip the tutorial, you will need to craft and build the mech yourself.  
 * Mechs now have a fuel system, being able to be powered by many more fuels than just erichus
   * You can use [this page](https://frackinuniverse.miraheze.org/wiki/Acceptable_Mech_Fuel) as a reference.
+  * Pressing the 'empty fuel' button does not give you the fuel back. R.I.P Ayano's mech.
 * A new mech management menu can be opened from the **Personal Tricoder** 
   * **This is how you manage most mech systems, remember to check this menu frequently**
 * Mechs now have health which is separate from the energy bar. They must be repaired on their own and do not automatically get health back on a recall.  
