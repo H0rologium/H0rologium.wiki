@@ -36,6 +36,17 @@ Including the creation of the machining table, in total to directly reach FTL co
 6. 10x Core fragments  
 
 To make machining table -> STL -> Warp Manifold -> FTL
+***  
+
+# Recipe Reference  
+#### Some trickier or new recipes I find myself looking up.
+
+This list is not organized or sorted by any account, each recipe may have its own research to unlock.  
+  
+#####  [Oil](https://frackinuniverse.miraheze.org/wiki/Oil) | [Sulfuric Acid]() | [Silicon](https://frackinuniverse.miraheze.org/wiki/Silicon) | [Battery](https://frackinuniverse.miraheze.org/wiki/Battery) | [Contaminated Water](https://frackinuniverse.miraheze.org/wiki/Contaminated_Water) | [Oxygen](https://frackinuniverse.miraheze.org/wiki/Oxygen) | [Hydrogen](https://frackinuniverse.miraheze.org/wiki/Hydrogen) | [Carbon](https://frackinuniverse.miraheze.org/wiki/Carbon)
+
+
+
 ***
 
 # Baby's first EPP! 
