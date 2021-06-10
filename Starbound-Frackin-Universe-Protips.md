@@ -258,7 +258,12 @@ Combo hits increase knockback resistance
 
 ***
 
-# 
+# Starbound Repos  
+#### A collection of somewhat relevant starbound repos  
 
+[FU-Compat Station Planner](https://github.com/zydeco/starbound-spacestationplanner) | [PyStarMap](https://github.com/apocalyptech/pystarboundmap) | [Command-Based Outfit Generator](https://github.com/Silverfeelin/Starbound-NgOutfitGenerator) | [Java Minimap tool](https://github.com/lxhmsk/starbound-minimap) | [Client-friendly LUA Animator](https://github.com/KrashV/LuAnimator) | [Modified IDE for modding](https://github.com/TheHeadmaster/Horizon)  
+[External Character Creator](https://github.com/Kawa-oneechan/SBCharCreator) | [SB Mod Maker](https://github.com/SilverFishCat/SBModMake) | 
+
+***  
 
 ##### *Source: [FU's Wiki](https://frackinuniverse.miraheze.org/wiki/)*
